@@ -1,6 +1,11 @@
 ## Welcome to the ASC-Back wiki!
 
+***
+
 
 ### Menu:
->[Wireframes](https://github.com/Wolfe-Lamprecht/ASC-Back/wiki/Wireframes)
+* [Proposal](https://github.com/Wolfe-Lamprecht/ASC-Back/wiki/Proposal)
+* [Wireframes](https://github.com/Wolfe-Lamprecht/ASC-Back/wiki/Wireframes)
  
+
+***
